@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 크롤링 데이터, 이미지
+*.csv
+data/
+images/
+*.jpg
+*.jpeg
+*.png
+
+# 키, 환경변수
+.env
